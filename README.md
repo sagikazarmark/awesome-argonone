@@ -117,6 +117,7 @@ Replacements for the "official" Argon ONE components.
 #### Docker
 
 - [jmercha/docker-argonone](https://github.com/jmercha/docker-argonone): Argon ONE daemon running in a Docker container.
+- [wielorzeczownik/docker-argonone](https://github.com/wielorzeczownik/docker-argonone): Based on the above, with Raspberry Pi 5 support, daemon fixes and a systemd image for the power button.
 
 ### argon1.sh
 
